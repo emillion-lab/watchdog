@@ -1,2 +1,1 @@
-fresh BAK/flight-cache.json	1796167761	1796167761
-fresh TAXISOFIA/flight-cache.json	1796167761	1796167761
+fresh KAT/data/risk_now.json	1796272728	1796272728
