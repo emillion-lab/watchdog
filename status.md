@@ -1,4 +1,4 @@
-# Watchdog — последна проверка 2026-12-09 18:42 UTC
+# Watchdog — последна проверка 2026-12-10 20:36 UTC
 
 - ✅ https://fish.taxi/
 - ✅ https://emillion-lab.github.io/BAK/
@@ -14,19 +14,19 @@
 - ✅ TomTom трафик /traffic (отговорът няма поле ok — проверява се data)
 - ✅ GPS на шофьорите /gps
 - ✅ SOS /health
-- ✅ BAK/bus-arrivals.json — свежест 0ч (праг 24ч)
-- ✅ BAK/flight-cache.json — свежест 0ч (праг 12ч)
-- ✅ TAXISOFIA/flight-cache.json — свежест 11ч (праг 12ч)
+- ✅ BAK/bus-arrivals.json — свежест 13ч (праг 24ч)
+- ✅ BAK/flight-cache.json — свежест 12ч (праг 12ч)
+- ✅ TAXISOFIA/flight-cache.json — свежест 9ч (праг 12ч)
 - ✅ SEV/bilet_events.json — свежест 0ч (праг 36ч)
-- ✅ SEV/events.json — свежест 49ч (праг 168ч)
+- ✅ SEV/events.json — свежест 75ч (праг 168ч)
 - ✅ ZUR/data/events.json — свежест 0ч (праг 48ч)
-- ✅ ZUR/data/flixbus.json — свежест 20ч (праг 30ч)
-- ✅ ZUR/data/transport.json — свежест 0ч (праг 30ч)
-- ✅ FISHTAXI/data/registry.json — свежест 53ч (праг 240ч)
-- ✅ TAXI/registry-pull-report.txt — свежест 190ч (праг 400ч)
-- ✅ KRES/data/historic_profile.json — свежест 189ч (праг 1080ч)
-- ✅ gramofonche/index.html — свежест 51ч (праг 192ч)
-- ❌ KAT/data/risk_now.json — данните са на 13ч (праг 12ч), скрейперът вероятно е спрял
+- ✅ ZUR/data/flixbus.json — свежест 10ч (праг 30ч)
+- ✅ ZUR/data/transport.json — свежест 11ч (праг 30ч)
+- ✅ FISHTAXI/data/registry.json — свежест 79ч (праг 240ч)
+- ✅ TAXI/registry-pull-report.txt — свежест 216ч (праг 400ч)
+- ✅ KRES/data/historic_profile.json — свежест 215ч (праг 1080ч)
+- ✅ gramofonche/index.html — свежест 77ч (праг 192ч)
+- ✅ KAT/data/risk_now.json — свежест 11ч (праг 12ч)
 - ✅ KAT/data/mvr_accidents.json — свежест 24ч (праг 72ч)
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/BAK/main/bus-arrivals.json
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/BAK/main/flight-cache.json
@@ -38,7 +38,4 @@
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/ZUR/main/data/transport.json
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/FISHTAXI/main/data/registry.json
 
-**От кога стоят:**
-- fresh KAT/data/risk_now.json — 0 дни
-
-**Резултат: НОВ проблем.**
+**Резултат: всичко е наред.**
