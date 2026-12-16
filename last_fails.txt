@@ -1,2 +1,3 @@
 fresh KAT/data/risk_now.json
 fresh TAXISOFIA/flight-cache.json
+fresh ZUR/data/flixbus.json
