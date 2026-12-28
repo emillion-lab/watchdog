@@ -1,2 +1,1 @@
-api https://mvr-proxy.mihov-emil.workers.dev/risk	1798371474	1798371474
 fresh TAXI/registry-pull-report.txt	1797676147	1798284514
