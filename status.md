@@ -1,4 +1,4 @@
-# Watchdog — последна проверка 2027-01-01 13:26 UTC
+# Watchdog — последна проверка 2027-01-02 11:58 UTC
 
 - ✅ https://fish.taxi/
 - ✅ https://emillion-lab.github.io/BAK/
@@ -14,20 +14,20 @@
 - ✅ TomTom трафик /traffic (отговорът няма поле ok — проверява се data)
 - ✅ GPS на шофьорите /gps
 - ✅ SOS /health
-- ✅ BAK/bus-arrivals.json — свежест 1ч (праг 24ч)
-- ✅ BAK/flight-cache.json — свежест 1ч (праг 12ч)
-- ✅ TAXISOFIA/flight-cache.json — свежест 5ч (праг 12ч)
+- ✅ BAK/bus-arrivals.json — свежест 0ч (праг 24ч)
+- ✅ BAK/flight-cache.json — свежест 4ч (праг 12ч)
+- ✅ TAXISOFIA/flight-cache.json — свежест 1ч (праг 12ч)
 - ✅ SEV/bilet_events.json — свежест 0ч (праг 36ч)
-- ✅ SEV/events.json — свежест 24ч (праг 168ч)
+- ✅ SEV/events.json — свежест 46ч (праг 168ч)
 - ✅ ZUR/data/events.json — свежест 0ч (праг 48ч)
-- ✅ ZUR/data/flixbus.json — свежест 14ч (праг 30ч)
+- ✅ ZUR/data/flixbus.json — свежест 13ч (праг 30ч)
 - ✅ ZUR/data/transport.json — свежест 0ч (праг 30ч)
-- ✅ FISHTAXI/data/registry.json — свежест 97ч (праг 240ч)
-- ✅ TAXI/registry-pull-report.txt — свежест 2ч (праг 400ч)
-- ✅ KRES/data/historic_profile.json — свежест 2ч (праг 1080ч)
-- ✅ gramofonche/index.html — свежест 96ч (праг 192ч)
-- ✅ KAT/data/risk_now.json — свежест 6ч (праг 12ч)
-- ✅ KAT/data/mvr_accidents.json — свежест 23ч (праг 72ч)
+- ✅ FISHTAXI/data/registry.json — свежест 120ч (праг 240ч)
+- ✅ TAXI/registry-pull-report.txt — свежест 25ч (праг 400ч)
+- ✅ KRES/data/historic_profile.json — свежест 25ч (праг 1080ч)
+- ✅ gramofonche/index.html — свежест 118ч (праг 192ч)
+- ✅ KAT/data/risk_now.json — свежест 0ч (праг 12ч)
+- ✅ KAT/data/mvr_accidents.json — свежест 21ч (праг 72ч)
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/BAK/main/bus-arrivals.json
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/BAK/main/flight-cache.json
 - ✅ валиден JSON: https://raw.githubusercontent.com/emillion-lab/BAK/main/bus-schedule.json
